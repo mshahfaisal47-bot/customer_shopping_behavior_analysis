@@ -229,10 +229,8 @@ The interactive dashboard provides business users with valuable insights through
 
 # 📸 Dashboard Preview
 
-<img width="1201" height="657" alt="Screenshot 2026-08-08 020248" src="https://github.com/user-attachments/assets/a25f33aa-5d17-473c-8819-24b1b0251bcb" />
-
 <p align="center">
-<img src="Dashboard/dashboard.png" width="900">
+<img width="1201" height="657" alt="Screenshot 2026-08-08 020248" src="https://github.com/user-attachments/assets/a25f33aa-5d17-473c-8819-24b1b0251bcb" />
 </p>
 
 ---
