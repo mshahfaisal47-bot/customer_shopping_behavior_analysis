@@ -374,7 +374,7 @@ This project is licensed under the **MIT License**.
 
 📧 Email: mshahfaisal0@gmail.com
 
-💼 LinkedIn: https://www.linkedin.com/in/md-shah-faisal-28a654212
+💼 LinkedIn: https://www.linkedin.com/in/mshahfaisal0
 
 🌐 GitHub: https://github.com/mshahfaisal47-bot
 
